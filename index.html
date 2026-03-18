@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Article | Jurnal Kesehatan Tambusai</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f2f2f2;
+}
+
+/* HEADER */
+
+.header{
+background:#2f638c;
+padding:10px 0;
+}
+
+.header-top{
+width:1100px;
+max-width:95%;
+margin:auto;
+display:flex;
+justify-content:flex-end;
+font-size:14px;
+color:white;
+}
+
+.header-top a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+}
+
+.header-container{
+width:1100px;
+max-width:95%;
+margin:auto;
+display:flex;
+align-items:center;
+padding-top:5px;
+}
+
+.header img{
+height:75px;
+width:auto;
+}
+
+/* MENU */
+
+.menu{
+background:#2f638c;
+padding:10px 0;
+}
+
+.menu .container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin-right:25px;
+font-size:14px;
+}
+
+/* CONTAINER */
+
+.container{
+width:1100px;
+max-width:95%;
+margin:auto;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb{
+font-size:13px;
+margin:20px 0;
+color:#777;
+}
+
+/* MAIN LAYOUT */
+
+.layout{
+display:grid;
+grid-template-columns:3fr 1fr;
+gap:30px;
+}
+
+/* ARTICLE */
+
+.article{
+background:white;
+border:1px solid #ddd;
+padding:25px;
+}
+
+/* TITLE */
+
+.title{
+font-size:28px;
+font-weight:bold;
+line-height:1.4;
+margin-bottom:25px;
+}
+
+/* META */
+
+.meta{
+display:grid;
+grid-template-columns:2fr 1fr;
+border-top:1px solid #ddd;
+margin-top:20px;
+}
+
+.left{
+padding:20px 0;
+}
+
+.right{
+border-left:1px solid #ddd;
+padding:20px;
+background:#fafafa;
+}
+
+.pdf{
+display:inline-block;
+border:1px solid #2f638c;
+padding:6px 15px;
+color:#2f638c;
+text-decoration:none;
+font-size:13px;
+margin-bottom:15px;
+}
+
+.meta-box{
+font-size:13px;
+margin-bottom:15px;
+}
+
+.author{
+font-weight:bold;
+margin-top:10px;
+}
+
+.affiliation{
+font-size:13px;
+color:#666;
+margin-bottom:5px;
+}
+
+.keywords{
+margin-top:15px;
+font-size:14px;
+}
+
+.abstract{
+margin-top:20px;
+line-height:1.7;
+font-size:14px;
+}
+
+.references{
+margin-top:20px;
+font-size:14px;
+line-height:1.7;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+background:white;
+border:1px solid #ddd;
+padding:20px;
+height:fit-content;
+}
+
+.sidebar a{
+display:block;
+text-decoration:none;
+color:#2f638c;
+margin-bottom:10px;
+font-size:14px;
+}
+
+/* VISITOR */
+
+.visitor{
+margin-top:20px;
+border:1px solid #cfcfcf;
+padding:10px;
+background:#eeeeee;
+font-size:13px;
+}
+
+.visitor-title{
+font-weight:bold;
+margin-bottom:8px;
+}
+
+.visitor-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:6px 20px;
+}
+
+.visitor-item{
+display:flex;
+align-items:center;
+}
+
+.visitor-item img{
+width:18px;
+margin-right:6px;
+}
+
+.pageviews{
+margin-top:10px;
+}
+
+/* TEMPLATE */
+
+.template{
+margin-top:25px;
+text-align:center;
+}
+
+.template img{
+width:130px;
+}
+
+.template a{
+text-decoration:none;
+color:#2f638c;
+font-weight:bold;
+}
+
+/* CERTIFICATE */
+
+.certificate{
+margin-top:25px;
+text-align:center;
+}
+
+.certificate img{
+width:100%;
+max-width:220px;
+}
+
+/* SINTA */
+
+.sinta{
+margin-top:20px;
+text-align:center;
+}
+
+.sinta img{
+width:170px;
+}
+
+/* FOOTER */
+
+.footer{
+margin-top:40px;
+background:#e9e9e9;
+padding:40px 0;
+}
+
+.footer-container{
+width:1100px;
+max-width:95%;
+margin:auto;
+display:flex;
+justify-content:flex-end;
+align-items:center;
+}
+
+.footer-text{
+text-align:right;
+color:#444;
+font-size:18px;
+line-height:1.4;
+}
+
+.footer-text span{
+display:block;
+font-size:34px;
+font-weight:300;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<div class="header">
+
+<div class="header-top">
+<a href="#">Register</a>
+<a href="#">Login</a>
+</div>
+
+<div class="header-container">
+<img src="header-jurnal.jpg" alt="Jurnal Kesehatan Tambusai">
+</div>
+
+</div>
+
+<!-- MENU -->
+
+<div class="menu">
+<div class="container">
+
+<div>
+<a href="#">Current</a>
+<a href="#">Archives</a>
+<a href="#">Announcements</a>
+<a href="#">About</a>
+</div>
+
+<div>
+<a href="#">Search</a>
+</div>
+
+</div>
+</div>
+
+
+<div class="container">
+
+<div class="breadcrumb">
+Home / Archives / Vol 7 No.1 (2026): MARET 2026 / Articles
+</div>
+
+<div class="layout">
+
+<!-- ARTICLE -->
+
+<div class="article">
+
+<div class="title">
+HUBUNGAN POLA MAKAN DENGAN KADAR GLUKOSA DARAH PASIEN DIABETES MELITUS
+</div>
+
+<div class="meta">
+
+<div class="left">
+
+<div class="author">Nur Ikhsan Yudha Pratama</div>
+<div class="affiliation">
+Sekolah Tinggi Ilmu Kesehatan RS Husada, Jakarta
+</div>
+
+<div class="author">Nia Rosliany</div>
+<div class="affiliation">
+Sekolah Tinggi Ilmu Kesehatan RS Husada, Jakarta
+</div>
+
+<div class="author">Yarwin Yari</div>
+<div class="affiliation">
+Sekolah Tinggi Ilmu Kesehatan RS Husada, Jakarta
+</div>
+
+<br>
+
+<b>DOI:</b>
+<a href="#">https://doi.org/10.31004/jkt.v7i1.59005044</a>
+
+<div class="keywords">
+<b>Keywords:</b> Pola  Makan, Kadar Glukosa Darah, Diabetes Melitus, FFQ.
+</div>
+
+<div class="abstract">
+
+<h3>Abstract</h3>
+
+Diabetes Melitus (DM) merupakan penyakit metabolik kronis yang ditandai oleh peningkatan kadar glukosa darah, salah satu penyebab kematian utama di Indonesia. Pola makan berperan penting  dalam  pengelolaan  kadar  glukosa  darah,  namun  masih  banyak  penderita  DM  yang memiliki kebiasaan makan yang tidak sehat. Penelitian ini bertujuan untuk menganalisis hubungan antara pola makan dengan peningkatan kadar glukosa darah pada pasien diabetes melitus di Puskesmas  X  Penjaringan  Jakarta  Utara.  Penelitian  ini  menggunakan  pendekatan  kuantitatif dengan desain cross-sectional. Sampel berjumlah 83 orang pasien DM yang dipilih melalui teknik purposive   sampling.   Pengumpulan   data   dilakukan   menggunakan   kuesioner   karakteristik demografi, Food Frequency Questionnaire (FFQ), dan data pemeriksaan kadar glukosa darah. Analisis data dilakukan secara univariat dan bivariat dengan uji Chi-Square. Hasil penelitian menunjukkan sebagian besar responden memiliki pola makan yang tidak baik. Terdapat hubungan yang  signifikan  antara  pola  makan  dengan  kadar  glukosa  darah  (p-value  <  0,05),  di  mana responden dengan pola makan tidak baik cenderung memiliki kadar glukosa darah yang tinggi. Terdapat hubungan yang signifikan antara pola makan dengan peningkatan kadar glukosa darah pada pasien diabetes melitus. Diperlukan edukasi berkelanjutan tentang pengaturan pola makan yang sehat untuk meningkatkan kualitas hidup penderita diabetes.
+
+</div>
+
+<div class="references">
+
+<h3>References</h3>
+
+Astutisari, I. D. A. E. C., AAA Yuliati Darmini, A. Y. D., & Ida Ayu Putri Wulandari, I. A. P. W. (2022). Hubungan Pola Makan Dan Aktivitas Fisik Dengan Kadar Gula Darah Pada Pasien Diabetes Melitus Tipe 2 Di Puskesmas Manggis I. Jurnal Riset Kesehatan Nasional, 6(2), 79–87. https://doi.org/10.37294/jrkn.v6i2.350
+Cho, N. H., & Shaw, J. E. (2021). IDF Diabetes Atlas: Global Estimates of Diabetes Prevalence for 2019 and Projections for 2030 and 2045. Diabetes Research and Clinical Practice, 157, 107843.
+Handayani, I., Siregar, I. S., & Ramadan, C. P. (2024). HUBUNGAN POLA MAKAN DENGAN KEJADIAN DIABETES MELLITUS DI PUSKESMAS BINJAI KOTA KOTA BINJAI. JINTAN: Jurnal Ilmu Keperawatan, 4(1), 94–104.
+Harding, M. M., Kwong, J., Hagler, D., & Reinisch, C. (2023). Lewis’s Medical-Surgical Nursing, 12th. Elsevier.
+Ignatavicius, D. D., Workman, M. L., Blair, M., Rebar, C., & Winkelman, C. (2020).  Medical Surgical Nursing Patient Centered Collaborative Care. In Elsevier (Vol. 8). Elsevier Mosby.
+Kemenkes. (2023). Survei Kesehatan Indonesia 2023 (SKI). Kemenkes, 235.
+
+Keogh, J. (2019). Medical Surgical Nursing Demystified. In McGraw-Hill Education (Vol. 3). McGraw-Hill Education eBooks.
+LeMone, P. P., Burke, K. M., Bauldoff, G. G., Lemone Priscilla, Karem M, Burke, G. B., LeMone, P. P., Burke, K. M., & Bauldoff, G. G. (2016). Buku Ajar Keperawatan Medikal Bedah. In M. Ester & P. wulandari, resti (Eds.), EGC (5th ed.).
+Lewis,  S.  L.,  &  Brown,  D.  (2018).  Medical  Surgical  Nursing.  In  Medical  Surgical Nursing Assesment and Management of Clinical Problems.
+Nurmeiliana, A., Octeriyedi, F., & Murniarni. (2024). Faktor-Faktor yang Berhubungan dengan Pola Makan pada Penderita Diabetes Militus Tipe II dengan Rentan Usia 45-55 Tahun di Wilayah Kerja Puskesmas Mentok Kabupaten Bangka Barat. Jurnal Pendidikan Tambusai, 8(1), 15084–15094.
+Saputra, W. D., Mustikawati, A. M., & Putri, D. A. (2024). Peningkatan Pemahaman Dasar Pola Makan Sehat guna Penanggulangan Stunting di Desa Kebonharjo, Kecamatan Polanharjo, Kabupaten Klaten. Jurnal Pengabdian, Riset, Kreativitas, Inovasi, Dan Teknologi Tepat Guna, 2(1), 153–159. https://doi.org/10.22146/parikesit.v2i1.9635
+Smeltzer, S. C., Bare, B. G., Wilkins, Williams, L., Smeltzer, S. C., Bare, B. G., Wilkins, & Williams, L. (2017). Textbook of Medical-Surgical Nursing. In M. Farrell (Ed.), Wolters Kluwer Health (Vol. 1). Lippincott Williams & Wilkins.
+Sun, H., Saeedi, P., Karuranga, S., Pinkepank, M., Ogurtsova, K., Duncan, B. B., Stein, C., Basit, A., Chan, J. C. N., Mbanya, J. C., Pavkov, M. E., Ramachandaran, A., Wild, S. H., James, S., Herman, W. H., Zhang, P., Bommer, C., Kuo, S., Boyko, E. J., & Magliano, D. J. (2022). IDF Diabetes Atlas: Global, regional and country-level diabetes prevalence  estimates for 2021 and projections for 2045. Diabetes Research and Clinical Practice, 183, 109119. https://doi.org/10.1016/j.diabres.2021.109119
+Widiastuti, W., Zulkarnaini, A., Mahatma, G., & Anita darmayanti. (2024). Review Artikel: Pengaruh Pola Asupan Makanan Terhadap Resiko Penyakit Diabetes. Journal of Public Health Science, 1(2), 108–125. https://doi.org/10.59407/jophs.v1i2.1066
+
+
+</div>
+
+</div>
+
+<div class="right">
+
+<a href="https://drive.google.com/file/d/1mbxwrr6qKMn2Tnod2mIoU5wn1YhTPeN-/view?usp=sharing" target="_blank" class="pdf">PDF</a>
+
+<div class="meta-box">
+<b>Published</b><br>
+2026-03-15
+</div>
+
+<div class="meta-box">
+<b>Issue</b><br>
+Vol 7 No.1 (2026)
+</div>
+
+<div class="meta-box">
+<b>Section</b><br>
+Articles
+</div>
+
+<div class="meta-box">
+<b>License</b><br>
+Creative Commons Attribution
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<a href="#">Editorial Team</a>
+<a href="#">Peer Reviewers</a>
+<a href="#">Focus & Scope</a>
+<a href="#">Author Guidelines</a>
+<a href="#">Author Fees</a>
+<a href="#">Publication Ethics</a>
+<a href="#">Open Access Policy</a>
+<a href="#">Peer Review Process</a>
+<a href="#">Article Processing Charges</a>
+<a href="#">Screening Plagiarism</a>
+<a href="#">Journal license</a>
+<a href="#">Abstracting & Indexing</a>
+<a href="#">Contact Us</a>
+
+<div class="visitor">
+
+<div class="visitor-title">Visitors</div>
+
+<div class="visitor-grid">
+
+<div class="visitor-item"><img src="https://flagcdn.com/w20/id.png"> ID 901</div>
+<div class="visitor-item"><img src="https://flagcdn.com/w20/in.png"> IN 4</div>
+
+<div class="visitor-item"><img src="https://flagcdn.com/w20/us.png"> US 72</div>
+<div class="visitor-item"><img src="https://flagcdn.com/w20/de.png"> DE 3</div>
+
+<div class="visitor-item"><img src="https://flagcdn.com/w20/jp.png"> JP 11</div>
+<div class="visitor-item"><img src="https://flagcdn.com/w20/tw.png"> TW 2</div>
+
+<div class="visitor-item"><img src="https://flagcdn.com/w20/cn.png"> CN 6</div>
+<div class="visitor-item"><img src="https://flagcdn.com/w20/sg.png"> SG 1</div>
+
+<div class="visitor-item"><img src="https://flagcdn.com/w20/ru.png"> RU 4</div>
+<div class="visitor-item"><img src="https://flagcdn.com/w20/au.png"> AU 1</div>
+
+</div>
+
+<div class="pageviews">
+Pageviews: 3,164
+</div>
+
+</div>
+
+<div class="template">
+<a href="https://docs.google.com/document/d/1uEqnu7UHKpZd1oOBuMiCMXQr88rf97aO/edit" target="_blank">
+<img src="template.png">
+<p>Download Journal Template</p>
+</a>
+</div>
+
+<div class="certificate">
+<img src="sertifikat-sinta.png" alt="Sertifikat Akreditasi">
+</div>
+
+<div class="sinta">
+<img src="sinta-s5.jpg" alt="Sinta S5">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+<div class="footer-container">
+
+<div class="footer-text">
+Platform & workflow by
+<span>OJS / PKP</span>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
+
